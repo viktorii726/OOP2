@@ -1,0 +1,6 @@
+C:\Проекты С# 2 курс\ProductionLib\bin\Debug\ProductionLib.dll
+C:\Проекты С# 2 курс\ProductionLib\bin\Debug\ProductionLib.pdb
+C:\Проекты С# 2 курс\ProductionLib\obj\Debug\ProductionLib.csproj.AssemblyReference.cache
+C:\Проекты С# 2 курс\ProductionLib\obj\Debug\ProductionLib.csproj.CoreCompileInputs.cache
+C:\Проекты С# 2 курс\ProductionLib\obj\Debug\ProductionLib.dll
+C:\Проекты С# 2 курс\ProductionLib\obj\Debug\ProductionLib.pdb

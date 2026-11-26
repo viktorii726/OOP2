@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LABA10", "LABA10.csproj", "{FDE123F2-68BC-4423-B553-83893B267DD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductionLib", "..\ProductionLib\ProductionLib.csproj", "{7503CD8C-F874-46AA-8178-837299DE712A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDE123F2-68BC-4423-B553-83893B267DD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDE123F2-68BC-4423-B553-83893B267DD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDE123F2-68BC-4423-B553-83893B267DD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDE123F2-68BC-4423-B553-83893B267DD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7503CD8C-F874-46AA-8178-837299DE712A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7503CD8C-F874-46AA-8178-837299DE712A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7503CD8C-F874-46AA-8178-837299DE712A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7503CD8C-F874-46AA-8178-837299DE712A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {78F78BEC-7C55-49E4-833E-DAFC8521E172}
+	EndGlobalSection
+EndGlobal
