@@ -1,0 +1,28 @@
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\bin\Debug\net9.0\App.exe
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\bin\Debug\net9.0\App.deps.json
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\bin\Debug\net9.0\App.runtimeconfig.json
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\bin\Debug\net9.0\App.dll
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\bin\Debug\net9.0\App.pdb
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.AssemblyInfoInputs.cache
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.AssemblyInfo.cs
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.csproj.CoreCompileInputs.cache
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.dll
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\refint\App.dll
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.pdb
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\App.genruntimeconfig.cache
+C:\Users\MIX PC\Documents\Codex\2026-12-11\oop\outputs\Lab11_variant9\App\obj\Debug\net9.0\ref\App.dll
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\bin\Debug\net9.0\App.exe
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\bin\Debug\net9.0\App.deps.json
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\bin\Debug\net9.0\App.runtimeconfig.json
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\bin\Debug\net9.0\App.dll
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\bin\Debug\net9.0\App.pdb
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.AssemblyInfoInputs.cache
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.AssemblyInfo.cs
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.csproj.CoreCompileInputs.cache
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.dll
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\refint\App.dll
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.pdb
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\App.genruntimeconfig.cache
+C:\Users\Вика\Desktop\вика\Lab11_variant9\App\obj\Debug\net9.0\ref\App.dll

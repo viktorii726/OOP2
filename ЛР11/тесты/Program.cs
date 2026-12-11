@@ -1,0 +1,17 @@
+using System.Collections;
+using Lab11;
+using ProductionLib;
+int passed = 0, failed = 0;
+void Test(string title, Action run) { try { run(); passed++; Console.WriteLine("PASS " + title); } catch (Exception ex) { failed++; Console.WriteLine("FAIL " + title + ": " + ex.Message); } }
+void Check(bool condition) { if (!condition) throw new Exception("Проверка не выполнена"); }
+Test("Добавление и удаление очереди и стека", () => { var c = new WorkCollections(); c.AddQueue(TestCollections.Generate(1)); c.AddQueue(TestCollections.Generate(2)); c.AddStack(TestCollections.Generate(1)); c.AddStack(TestCollections.Generate(2)); Check(c.RemoveQueue("цех 1") && c.RemoveStack("цех 1")); Check(c.Queue.Count == 1 && c.Stack.Count == 1 && !c.RemoveQueue("нет") && !c.RemoveStack("нет")); });
+Test("Порядок после удаления из середины", () => { var c = new WorkCollections(); for (int i = 0; i < 3; i++) { c.AddQueue(TestCollections.Generate(i)); c.AddStack(TestCollections.Generate(i)); } c.RemoveQueue("Цех 1"); c.RemoveStack("Цех 1"); Check(c.Queue.Cast<Production>().Select(x=>x.Name).SequenceEqual(new[]{"Цех 0","Цех 2"})); Check(c.Stack.Select(x=>x.Name).SequenceEqual(new[]{"Цех 2","Цех 0"})); });
+Test("Сортировка и поиск", () => { var c = new WorkCollections(); c.AddQueue(TestCollections.Generate(2)); c.AddQueue(TestCollections.Generate(1)); c.AddStack(TestCollections.Generate(2)); c.AddStack(TestCollections.Generate(1)); c.SortQueue(); c.SortStack(); Check(((Production)c.Queue.Peek()!).Workers == 2 && c.Stack.Peek().Workers == 2); Check(c.FindQueue("ЦЕХ 2") != null && c.FindStack("нет") == null); });
+Test("Клонирование без общей ссылки на начальника", () => { var c = new WorkCollections(); c.AddQueue(TestCollections.Generate(1)); c.AddStack(TestCollections.Generate(1)); var q = c.CloneQueue(); var s = c.CloneStack(); ((Production)q.Peek()!).Head.Name = "Другой"; s.Peek().Head.Name = "Другой"; Check(((Production)c.Queue.Peek()!).Head.Name == "Иванов" && c.Stack.Peek().Head.Name == "Иванов"); });
+Test("Три запроса к разным типам", () => { var arr = new Production[] { new Factory(), new Shop(), new Workroom() }; Check(WorkCollections.CountFactories(arr) == 1 && WorkCollections.Shops(arr).Count() == 1 && WorkCollections.TotalOutput(arr) == 0); });
+Test("Четыре коллекции и поиск по содержимому", () => { var c = new TestCollections(); Check(c.Counts.All(x=>x == 1000)); foreach (int i in new[]{0,500,999}) Check(c.Search(TestCollections.Generate(i)).All(x=>x)); Check(c.Search(TestCollections.Generate(1001)).All(x=>!x)); });
+Test("Добавление и удаление независимой копии", () => { var c = new TestCollections(0); var p = TestCollections.Generate(7); c.Add(p); p.Name = "Изменён"; Check(c.Search(TestCollections.Generate(7)).All(x=>x)); Check(c.Remove(TestCollections.Generate(7))); Check(c.Counts.All(x=>x == 0) && !c.Remove(TestCollections.Generate(7))); });
+Test("Повторный ключ и несовпадающее значение", () => { var c = new TestCollections(1); var x = TestCollections.Generate(0); x.Area = 99; Check(!c.Remove(x) && c.Counts.All(n=>n==1)); try { c.Add(x); throw new Exception("Исключение не выброшено"); } catch (ArgumentException) {} Check(c.Counts.All(n=>n == 1)); });
+Test("Поиск и строки учитывают производные поля", () => { var c = new TestCollections(1); var x = TestCollections.Generate(0); x.Area = 99; bool[] r = c.Search(x); Check(!r[0] && !r[1] && r[2] && r[3] && !r[4]); });
+Console.WriteLine($"Тесты: {passed} пройдено, {failed} не пройдено");
+return failed == 0 ? 0 : 1;
